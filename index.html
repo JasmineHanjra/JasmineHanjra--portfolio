@@ -3,419 +3,315 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Jasmine Kaur Hanjra, a computer science and data science graduate from Rutgers University and M.S. Computer Science student at NYU Courant.">
-    <title>Jasmine Kaur Hanjra | Computer Science & Data Science</title>
+    <title>Jasmine Kaur Hanjra | Data, AI and Product</title>
+    <meta name="description" content="Jasmine Kaur Hanjra is an M.S. Computer Science student at NYU Courant who turns messy real-world data into dashboards, models and AI tools people actually use.">
+    <meta property="og:title" content="Jasmine Kaur Hanjra">
+    <meta property="og:description" content="M.S. Computer Science at NYU Courant. Data, AI and product.">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#0b0d12">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231a1713'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%23e0502f' stroke-width='5'/%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="preload" as="image" href="img/jas-cutout.webp">
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <a href="#home">Jasmine Hanjra</a>
-            </div>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="progress" aria-hidden="true"><span></span></div>
 
-            <div class="nav-menu" id="navMenu">
-                <a href="#home" class="nav-link">Home</a>
-                <a href="#about" class="nav-link">About</a>
-                <a href="#education" class="nav-link">Education</a>
-                <a href="#experience" class="nav-link">Experience</a>
-                <a href="#projects" class="nav-link">Projects</a>
-                <a href="#skills" class="nav-link">Skills</a>
-                <a href="#contact" class="nav-link">Contact</a>
-            </div>
+    <header class="nav" id="nav">
+        <a href="#top" class="nav-logo">Jasmine Hanjra</a>
+        <nav class="nav-links" aria-label="Main">
+            <a href="#about">About</a>
+            <a href="#work">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="menu">Menu</button>
+    </header>
+    <div class="menu" id="menu" hidden>
+        <a href="#about">About</a>
+        <a href="#work">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
 
-            <button class="nav-toggle" id="navToggle" aria-label="Open navigation menu">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </button>
-        </div>
-    </nav>
-
-    <main>
-        <section id="home" class="hero">
-            <div class="container hero-grid">
-                <div class="hero-content fade-in">
-                    <p class="eyebrow">Computer Science • Data Science • Machine Learning</p>
-                    <h1 class="hero-title">Jasmine Kaur Hanjra</h1>
-                    <h2 class="hero-subtitle">M.S. Computer Science Student at NYU Courant</h2>
-                    <p class="hero-description">
-                        Rutgers Computer Science and Data Science graduate building practical machine learning, data science, and AI tools from messy real-world data.
+    <main id="main">
+        <!-- HERO -->
+        <section class="hero" id="top">
+            <div class="stage" id="stage">
+                <div class="stage-light" aria-hidden="true"></div>
+                <div class="stage-beam" aria-hidden="true"></div>
+                <h1 class="hero-name" aria-label="Jasmine Kaur Hanjra">
+                    <span class="line l1" aria-hidden="true"><span class="typed" data-type="Jasmine"></span></span>
+                    <span class="line l2" aria-hidden="true"><span class="typed" data-type="Kaur Hanjra"></span><span class="caret"></span></span>
+                </h1>
+                <img class="hero-cutout" src="img/jas-cutout.webp" width="762" height="1200"
+                     alt="Jasmine on stage with a microphone, pitching at the Gemini 4 NYC Hackathon" fetchpriority="high">
+                <div class="hero-copy">
+                    <p class="hero-lede">
+                        M.S. Computer Science student at NYU Courant. I take messy real-world data and turn it into
+                        things people actually use: dashboards, recommenders, and AI tools.
                     </p>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-light magnetic"><span>See my work</span>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+                        <a href="Jasmine_Hanjra_Resume.pdf" class="btn btn-outline magnetic" target="_blank" rel="noopener"><span>Resume</span>
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+                    </div>
+                </div>
+                <p class="hero-caption mono">Pitching Klik · Gemini 4 NYC Hackathon · Top 6</p>
+                <span class="scroll-cue" aria-hidden="true"><span></span></span>
+            </div>
+            <div class="marquee" aria-hidden="true">
+                <div class="marquee-track">
+                    <span>Data analysis</span><i></i><span>Dashboards</span><i></i><span>Machine learning</span><i></i><span>NLP</span><i></i><span>AI agents</span><i></i><span>Product thinking</span><i></i>
+                    <span>Data analysis</span><i></i><span>Dashboards</span><i></i><span>Machine learning</span><i></i><span>NLP</span><i></i><span>AI agents</span><i></i><span>Product thinking</span><i></i>
+                </div>
+            </div>
+        </section>
 
-                    <div class="hero-buttons">
-                        <a href="#projects" class="btn btn-primary">View Projects</a>
-                        <a href="Jasmine_Hanjra_Resume.pdf" download="Jasmine_Hanjra- Resume.pdf" class="btn btn-secondary">
-                            <i class="fas fa-download"></i> Download Resume
+        <!-- ABOUT -->
+        <section class="section about" id="about">
+            <div class="wrap about-grid">
+                <h2 class="section-title reveal">About</h2>
+                <div class="about-copy">
+                    <p class="big reveal">
+                        I like the part of a project where the data is a mess and nobody knows what it's saying yet.
+                        My favorite work ends with someone using what I built to make a real decision.
+                    </p>
+                </div>
+            </div>
+
+            <div class="wrap edu">
+                <article class="edu-item reveal">
+                    <div class="edu-head">
+                        <h3>New York University, Courant Institute</h3>
+                        <span class="mono">Jan 2026 – Dec 2027</span>
+                    </div>
+                    <p class="edu-deg">M.S. Computer Science</p>
+                    <ul class="chips">
+                        <li>Machine Learning</li><li>Natural Language Processing</li><li>AI in Genomics</li>
+                        <li>Fundamental Algorithms</li><li>Operating Systems</li><li>Programming Languages</li>
+                    </ul>
+                </article>
+                <article class="edu-item reveal">
+                    <div class="edu-head">
+                        <h3>Rutgers University–New Brunswick</h3>
+                        <span class="mono">Sep 2022 – Dec 2025</span>
+                    </div>
+                    <p class="edu-deg">B.S. Computer Science &amp; Data Science, minor in Statistics. Cum Laude, GPA 3.51, Dean's List five semesters</p>
+                    <ul class="chips">
+                        <li>Deep Learning</li><li>Artificial Intelligence</li><li>Bayesian Data Analysis</li>
+                        <li>Statistical Learning</li><li>Regression Methods</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE -->
+        <section class="section work" id="work">
+            <div class="wrap">
+                <h2 class="section-title reveal">Experience</h2>
+                <ol class="timeline">
+                    <li class="tl-line" aria-hidden="true"><span></span></li>
+
+                    <li class="job reveal">
+                        <div class="job-meta">
+                            <span class="mono">Sep 2026 – Present</span>
+                            <span class="org">NYU Wagner</span>
+                        </div>
+                        <div class="job-body">
+                            <h3>Graduate Project Assistant, Student Group Administration</h3>
+                            <ul>
+                                <li>Built a "mega sheet" that automatically pulls in every NYU event and sorts it for each Wagner student group, so groups stop hunting across calendars.</li>
+                                <li>Review and approve student group reimbursement requests.</li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="job reveal">
+                        <div class="job-meta">
+                            <span class="mono">Until Aug 2026</span>
+                            <span class="org">NYU Stern</span>
+                        </div>
+                        <div class="job-body">
+                            <h3>Data Manager &amp; Student Engagement Fellow</h3>
+                            <ul>
+                                <li>Tracked engagement for about <span class="count" data-to="30">30</span> students and built the reports and dashboards in Google Sheets.</li>
+                                <li>Analyzed about 30 survey responses; staff used my recommendations to plan the following summer.</li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="job reveal">
+                        <div class="job-meta">
+                            <span class="mono">Jul – Aug 2026</span>
+                            <span class="org">NYU Donor Relations &amp; Stewardship</span>
+                        </div>
+                        <div class="job-body">
+                            <h3>Student Worker</h3>
+                            <ul>
+                                <li>Entered and verified donor records in Blackbaud CRM.</li>
+                                <li>Wrote Python scripts analyzing <span class="count" data-to="1400" data-suffix="+">1,400+</span> donor records for a major-gifts recognition society: manager assignments, overlaps between giving societies, and alumni and parent status.</li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="job reveal">
+                        <div class="job-meta">
+                            <span class="mono">Sep – Dec 2025</span>
+                            <span class="org">DIMACS, Rutgers University</span>
+                        </div>
+                        <div class="job-body">
+                            <h3>Data Science Research Extern, Team Lead</h3>
+                            <ul>
+                                <li>Led a 4-person team working on imbalanced datasets: SMOTE and Tomek Links preprocessing, the SPLIT algorithm, benchmarked against Random Forest and XGBoost.</li>
+                                <li>Built Python and SQL pipelines on the Amarel HPC cluster and presented findings to our faculty supervisor.</li>
+                            </ul>
+                        </div>
+                    </li>
+
+                    <li class="job reveal">
+                        <div class="job-meta">
+                            <span class="mono">2019 – Present</span>
+                            <span class="org">Khalsa School, Easton PA</span>
+                        </div>
+                        <div class="job-body">
+                            <h3>Volunteer Punjabi Language Instructor &amp; Curriculum Designer</h3>
+                            <ul>
+                                <li>Designed and teach the curriculum for 15–20 students per session across levels, including exams and spelling tests in Gurmukhi.</li>
+                                <li>Helped grow the program from near closure to <span class="count" data-to="79">79</span> weekly students.</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ol>
+
+                <div class="also reveal">
+                    <h3 class="also-title">Also</h3>
+                    <ul class="also-list">
+                        <li><strong>Event Coordinator, Board Member</strong><span>United Sikh Association at NYU · Sep 2026 – May 2027</span></li>
+                        <li><strong>Orientation Leader</strong><span>NYU GSAS · 2026</span></li>
+                        <li><strong>Board Member, Logistics &amp; Operations</strong><span>Rutgers Sikh Student Association · 2024 – 2025 · 8+ events a semester for 200+ people</span></li>
+                        <li><strong>Volunteer Judge</strong><span>Speech &amp; Debate, New Jersey · 2024 – Present</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section projects" id="projects">
+            <div class="wrap">
+                <h2 class="section-title reveal">Projects</h2>
+
+                <div class="features">
+                    <article class="feature">
+                        <a class="shot" href="https://github.com/JasmineHanjra/prevue" target="_blank" rel="noopener" aria-label="Prevue code on GitHub">
+                            <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><em>prevue · demo post check</em></span>
+                            <span class="shot-img"><img src="img/prevue.webp" width="1400" height="874" loading="lazy" alt="Prevue flagging a demo post at 79 out of 100 risk because of a building number and street sign"></span>
                         </a>
-                    </div>
-                </div>
-
-                <aside class="hero-card fade-in" aria-label="Profile highlights">
-                    <div class="hero-card-header">
-                        <span class="status-dot"></span>
-                        <span>Open to internships and collaborations</span>
-                    </div>
-
-                    <div class="stat-list">
-                        <div class="stat-item">
-                            <strong>Rutgers</strong>
-                            <span>B.S. CS & Data Science, Cum Laude</span>
+                        <div class="feature-copy">
+                            <p class="mono feature-meta">HackPrinceton 2026 · Solo</p>
+                            <h3>Prevue</h3>
+                            <p>A posting app with a built-in privacy agent. Before you post, it checks your photo, caption and past posts for clues a stranger could use to find you, scores the risk from 0 to 100, and fixes them in one click. AI finds the clues; fixed rules do the scoring.</p>
+                            <ul class="tags"><li>Python</li><li>FastAPI</li><li>OpenCV</li><li>LangChain</li><li>Gemini</li></ul>
+                            <a class="project-link" href="https://github.com/JasmineHanjra/prevue" target="_blank" rel="noopener">View code <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
                         </div>
+                    </article>
 
-                        <div class="stat-item">
-                            <strong>NYU Courant</strong>
-                            <span>M.S. Computer Science</span>
+                    <article class="feature flip">
+                        <div class="shot photo-shot">
+                            <span class="shot-img"><img src="img/klik-pitch.webp" width="1400" height="933" loading="lazy" alt="Jasmine pitching Klik on stage at the Gemini 4 NYC Hackathon"></span>
                         </div>
-
-                        <div class="stat-item">
-                            <strong>Focus</strong>
-                            <span>ML, data pipelines, NLP, computer vision</span>
+                        <div class="feature-copy">
+                            <p class="mono feature-meta accent">Gemini 4 NYC Hackathon · Top 6</p>
+                            <h3>Klik</h3>
+                            <p>My idea, built with two NYU teammates. I came up with the concept, tested the product, pushed improvements, and built and gave the pitch. We placed in the top 6 and applied to NYU Startup Bootcamp to keep building it.</p>
+                            <ul class="tags"><li>Product</li><li>Pitching</li><li>Gemini</li></ul>
                         </div>
-                    </div>
-                </aside>
-            </div>
-        </section>
+                    </article>
 
-        <section id="about" class="about">
-            <div class="container">
-                <h2 class="section-title fade-in">About Me</h2>
-
-                <div class="about-content fade-in">
-                    <p>
-                        I’m a computer science graduate student at New York University with a B.S. in Computer Science and Data Science from Rutgers University and a minor in Statistics. My background combines machine learning, data analysis, statistical modeling, and software development.
-                    </p>
-
-                    <p>
-                        I’m especially interested in building AI and data-driven tools that solve real problems, from recommendation systems to resume matching and accessibility-focused computer vision projects. I enjoy working with messy datasets, finding patterns, and turning technical ideas into clear, usable systems.
-                    </p>
-                </div>
-            </div>
-        </section>
-
-        <section id="education" class="education">
-            <div class="container">
-                <h2 class="section-title fade-in">Education</h2>
-
-                <div class="education-card fade-in">
-                    <div class="education-header">
-                        <h3>Master of Science in Computer Science</h3>
-                        <span class="education-date">Jan 2026 – Dec 2027</span>
-                    </div>
-
-                    <p class="education-institution">New York University, Courant Institute – New York, NY</p>
-
-                    <div class="education-details single-line">
-                        <div class="education-item">
-                            <strong>Coursework:</strong> Machine Learning, Fundamental Algorithms, Programming Languages
-                        </div>
-                    </div>
-                </div>
-
-                <div class="education-card fade-in">
-                    <div class="education-header">
-                        <h3>Bachelor of Science in Computer Science & Data Science</h3>
-                        <span class="education-date">Sep 2022 – Dec 2025</span>
-                    </div>
-
-                    <p class="education-institution">Rutgers University – New Brunswick, NJ</p>
-
-                    <div class="education-details">
-                        <div class="education-item">
-                            <strong>Minor:</strong> Statistics
-                        </div>
-
-                        <div class="education-item">
-                            <strong>GPA:</strong> 3.51
-                        </div>
-
-                        <div class="education-item">
-                            <strong>Honors:</strong> Cum Laude, Dean's List: Five Semesters
-                        </div>
-                    </div>
-
-                    <div class="coursework">
-                        <h4>Relevant Coursework</h4>
-
-                        <div class="coursework-list">
-                            <span class="course">Deep Learning</span>
-                            <span class="course">Artificial Intelligence</span>
-                            <span class="course">Bayesian Data Analysis</span>
-                            <span class="course">Statistical Learning</span>
-                            <span class="course">Regression Methods</span>
-                            <span class="course">Data Visualization</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="experience" class="experience">
-            <div class="container">
-                <h2 class="section-title fade-in">Experience</h2>
-
-                <div class="experience-grid">
-                    <div class="experience-card fade-in">
-                        <div class="experience-header">
-                            <h3>Data Science Research Extern - Team Lead</h3>
-                            <span class="experience-date">Sep 2025 – Dec 2025</span>
-                        </div>
-
-                        <p class="experience-company">DIMACS, Rutgers University – Piscataway, NJ</p>
-
-                        <ul class="experience-description">
-                            <li>Led a 4-person research team working with imbalanced datasets, SMOTE, Tomek Links, SPLIT, Random Forest, and XGBoost.</li>
-                            <li>Built Python and SQL data pipelines on the Amarel HPC Cluster to support data processing, validation, and analysis.</li>
-                            <li>Presented findings to a faculty supervisor and managed team documentation, deliverables, and communication.</li>
-                        </ul>
-                    </div>
-
-                    <div class="experience-card fade-in">
-                        <div class="experience-header">
-                            <h3>Punjabi Language Instructor & Curriculum Designer</h3>
-                            <span class="experience-date">2019 – Present</span>
-                        </div>
-
-                        <p class="experience-company">Khalsa School – Easton, PA</p>
-
-                        <ul class="experience-description">
-                            <li>Designed and taught Punjabi language curriculum for 15–20 students per session across different proficiency levels.</li>
-                            <li>Helped grow the program from near-closure to 79 active weekly students over 6+ years.</li>
-                            <li>Tracked student progress and adapted lessons based on ongoing feedback and assessment.</li>
-                        </ul>
-                    </div>
-
-                    <div class="experience-card fade-in">
-                        <div class="experience-header">
-                            <h3>Board Member - Logistics & Operations</h3>
-                            <span class="experience-date">Sep 2024 – May 2025</span>
-                        </div>
-
-                        <p class="experience-company">Rutgers Sikh Student Association – New Brunswick, NJ</p>
-
-                        <ul class="experience-description">
-                            <li>Planned 8+ events per semester for 200+ participants, coordinating logistics, budgeting, and vendors.</li>
-                            <li>Increased attendance by 25% through organized communication and student outreach.</li>
-                            <li>Maintained shared records and supported clear communication across the student body.</li>
-                        </ul>
-                    </div>
-
-                    <div class="experience-card fade-in">
-                        <div class="experience-header">
-                            <h3>Volunteer Judge - Speech & Debate Competitions</h3>
-                            <span class="experience-date">2024 – Present</span>
-                        </div>
-
-                        <p class="experience-company">New Jersey</p>
-
-                        <ul class="experience-description">
-                            <li>Evaluated 30+ student presentations per cycle and provided structured written feedback under strict deadlines.</li>
-                            <li>Applied consistent judging standards across rounds while supporting student growth and communication skills.</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="projects">
-            <div class="container">
-                <h2 class="section-title fade-in">Projects</h2>
-
-                <div class="projects-grid">
-                    <div class="project-card fade-in">
-                        <div class="project-header">
-                            <h3>musikal - DJ Track Recommendation System</h3>
-
-                            <div class="project-tags">
-                                <span class="tag">Machine Learning</span>
-                                <span class="tag">Audio Features</span>
-                                <span class="tag">Recommendation Systems</span>
-                            </div>
-                        </div>
-
-                        <p class="project-description">
-                            Built a DJ track recommendation system using 64,754 real DJ transitions and audio features including BPM, MFCC, and chroma. Trained and evaluated four ML models, with Gradient Boosting reaching 77% test accuracy and about 5x Recall@1 over a random baseline.
-                        </p>
-
-                        <div class="project-links">
-                            <a href="https://github.com/JasmineHanjra" class="project-link" target="_blank" rel="noopener">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="project-card fade-in">
-                        <div class="project-header">
-                            <h3>AI Resume - Job Description Matcher</h3>
-
-                            <div class="project-tags">
-                                <span class="tag">Python</span>
-                                <span class="tag">NLP</span>
-                                <span class="tag">SBERT</span>
-                                <span class="tag">Streamlit</span>
-                            </div>
-                        </div>
-
-                        <p class="project-description">
-                            Built an end-to-end NLP pipeline benchmarking SBERT and TF-IDF for resume-job description matching, with similarity scoring and an interactive Streamlit dashboard.
-                        </p>
-
-                        <div class="project-links">
-                            <a href="https://github.com/JasmineHanjra/Resume-JD-Matcher" class="project-link" target="_blank" rel="noopener">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="project-card fade-in">
-                        <div class="project-header">
-                            <h3>ASL Sign Language Detection</h3>
-
-                            <div class="project-tags">
-                                <span class="tag">Computer Vision</span>
-                                <span class="tag">TensorFlow</span>
-                                <span class="tag">Keras</span>
-                                <span class="tag">CNN</span>
-                            </div>
-                        </div>
-
-                        <p class="project-description">
-                            Designed and tuned a CNN for American Sign Language image classification, reaching about 95% validation accuracy through structured dataset validation and hyperparameter tuning.
-                        </p>
-
-                        <div class="project-links">
-                            <a href="https://github.com/JasmineHanjra/ASL-Sign-Language-CNN" class="project-link" target="_blank" rel="noopener">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="project-card fade-in">
-                        <div class="project-header">
+                    <article class="feature">
+                        <a class="shot" href="https://github.com/JasmineHanjra/Flight-Delay-Risk-Advisor" target="_blank" rel="noopener" aria-label="Flight Delay Risk Advisor code on GitHub">
+                            <span class="shot-bar" aria-hidden="true"><i></i><i></i><i></i><em>flight delay risk advisor</em></span>
+                            <span class="shot-img"><img src="img/flight-delay.webp" width="1399" height="657" loading="lazy" alt="Flight Delay Risk Advisor showing an 11.3 percent delay risk, likely on time, with 80.2 percent model accuracy"></span>
+                        </a>
+                        <div class="feature-copy">
+                            <p class="mono feature-meta">Explainable ML</p>
                             <h3>Flight Delay Risk Advisor</h3>
-
-                            <div class="project-tags">
-                                <span class="tag">Logistic Regression</span>
-                                <span class="tag">SHAP</span>
-                                <span class="tag">Streamlit</span>
-                            </div>
+                            <p>Pick a route, airline and time, and it estimates the chance you land 15+ minutes late, using an interpretable logistic regression trained on U.S. DOT on-time data. It also shows lower-risk times and airlines for the same route.</p>
+                            <ul class="tags"><li>scikit-learn</li><li>Logistic regression</li><li>Streamlit</li><li>Plotly</li></ul>
+                            <a class="project-link" href="https://github.com/JasmineHanjra/Flight-Delay-Risk-Advisor" target="_blank" rel="noopener">View code <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
                         </div>
+                    </article>
+                </div>
 
-                        <p class="project-description">
-                            Built a traveler-friendly machine learning app that estimates flight delay risk and explains the main factors behind each prediction using interpretable model outputs.
-                        </p>
+                <h3 class="more-title reveal">More projects</h3>
+                <ul class="more">
+                    <li class="more-row reveal">
+                        <span class="more-name">musikal</span>
+                        <span class="more-desc">DJ track recommender trained on <span class="count" data-to="64754">64,754</span> real DJ transitions. Gradient Boosting hit 77% test accuracy and about 5x Recall@1 over random. Team of four, research poster.</span>
+                        <span class="mono more-meta">NYU ML · 2026</span>
+                    </li>
+                    <li class="more-row reveal">
+                        <span class="more-name">Trailmarker</span>
+                        <span class="more-desc">"Know what matters right now." Tells college students what to do at each stage, from when internship applications open to resources most people find too late.</span>
+                        <span class="mono more-meta">Stellic Pathfinders</span>
+                    </li>
+                    <li class="more-row reveal">
+                        <span class="more-name">LLM Codenames</span>
+                        <span class="more-desc">Language models playing Codenames together. Do same-family models communicate better, and can they adapt to a partner they've never worked with?</span>
+                        <span class="mono more-meta">NYU NLP · In progress</span>
+                    </li>
+                    <li class="more-row reveal">
+                        <span class="more-name">Resume ↔ Job Matcher</span>
+                        <span class="more-desc">Compares SBERT and TF-IDF for matching resumes to job descriptions, with scores in an interactive Streamlit dashboard.</span>
+                        <span class="mono more-meta">NLP</span>
+                    </li>
+                    <li class="more-row reveal">
+                        <span class="more-name">ASL Sign Detection</span>
+                        <span class="more-desc">A CNN that classifies American Sign Language hand signs, tuned to about 95% validation accuracy.</span>
+                        <span class="mono more-meta">Computer vision</span>
+                    </li>
+                </ul>
 
-                        <div class="project-links">
-                            <a href="https://github.com/JasmineHanjra/Flight-Delay-Risk-Advisor" class="project-link" target="_blank" rel="noopener">
-                                <i class="fab fa-github"></i> GitHub
-                            </a>
-                        </div>
-                    </div>
+                <div class="skills reveal">
+                    <div><h3>Data</h3><p>Python, SQL, R, pandas, NumPy, Google Sheets, Excel, Tableau</p></div>
+                    <div><h3>Machine learning</h3><p>scikit-learn, TensorFlow, Keras, PyTorch, SBERT, librosa</p></div>
+                    <div><h3>Building</h3><p>Java, Streamlit, FastAPI, LangChain, Gemini API, Git, Linux</p></div>
+                    <div><h3>Languages</h3><p>English, Punjabi, Hindi</p></div>
                 </div>
             </div>
         </section>
 
-        <section id="skills" class="skills">
-            <div class="container">
-                <h2 class="section-title fade-in">Technical Skills</h2>
 
-                <div class="skills-grid">
-                    <div class="skill-category fade-in">
-                        <h3>Programming & Data</h3>
-
-                        <div class="skill-items">
-                            <span class="skill-item">Python</span>
-                            <span class="skill-item">SQL</span>
-                            <span class="skill-item">R</span>
-                            <span class="skill-item">Java</span>
-                            <span class="skill-item">pandas</span>
-                            <span class="skill-item">NumPy</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category fade-in">
-                        <h3>Machine Learning</h3>
-
-                        <div class="skill-items">
-                            <span class="skill-item">scikit-learn</span>
-                            <span class="skill-item">TensorFlow</span>
-                            <span class="skill-item">PyTorch</span>
-                            <span class="skill-item">Keras</span>
-                            <span class="skill-item">Statistical Modeling</span>
-                            <span class="skill-item">Model Evaluation</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category fade-in">
-                        <h3>Tools & Platforms</h3>
-
-                        <div class="skill-items">
-                            <span class="skill-item">Streamlit</span>
-                            <span class="skill-item">Tableau</span>
-                            <span class="skill-item">Git</span>
-                            <span class="skill-item">Linux/Unix</span>
-                            <span class="skill-item">Amarel HPC</span>
-                            <span class="skill-item">Google Workspace</span>
-                        </div>
-                    </div>
-
-                    <div class="skill-category fade-in">
-                        <h3>Other</h3>
-
-                        <div class="skill-items">
-                            <span class="skill-item">Canva</span>
-                            <span class="skill-item">Microsoft Office</span>
-                            <span class="skill-item">English</span>
-                            <span class="skill-item">Punjabi</span>
-                            <span class="skill-item">Hindi</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="contact">
-            <div class="container">
-                <h2 class="section-title fade-in">Get In Touch</h2>
-
-                <div class="contact-content fade-in">
-                    <p class="contact-description">
-                        I’m open to internships, research opportunities, and collaborations in software engineering, machine learning, and data science.
-                    </p>
-
-                    <div class="contact-info">
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <a href="mailto:hanjrajasmine@gmail.com">hanjrajasmine@gmail.com</a>
-                        </div>
-
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>New York, NY</span>
-                        </div>
-                    </div>
-
-                    <div class="social-links">
-                        <a href="https://linkedin.com/in/jasminehanjra" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn profile">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-
-                        <a href="https://github.com/JasmineHanjra" target="_blank" rel="noopener" class="social-link" aria-label="GitHub profile">
-                            <i class="fab fa-github"></i>
-                        </a>
-                    </div>
-                </div>
+        <!-- CONTACT -->
+        <section class="section contact" id="contact">
+            <div class="wrap">
+                <h2 class="contact-title reveal">Let's talk.</h2>
+                <p class="contact-lede reveal">Always happy to talk about data, AI, and building things people actually use.</p>
+                <a class="email magnetic reveal" href="mailto:hanjrajasmine@gmail.com">
+                    <span>hanjrajasmine@gmail.com</span>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </a>
+                <ul class="socials reveal">
+                    <li><a href="https://linkedin.com/in/jasminehanjra" target="_blank" rel="noopener">LinkedIn</a></li>
+                    <li><a href="https://github.com/JasmineHanjra" target="_blank" rel="noopener">GitHub</a></li>
+                    <li><a href="Jasmine_Hanjra_Resume.pdf" target="_blank" rel="noopener">Resume</a></li>
+                </ul>
             </div>
         </section>
     </main>
 
     <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Jasmine Kaur Hanjra. All rights reserved.</p>
+        <div class="wrap footer-inner">
+            <span>Jasmine Kaur Hanjra · New York, NY</span>
+            <a href="#top" class="totop">Back to top ↑</a>
         </div>
     </footer>
+
 
     <script src="script.js"></script>
 </body>
